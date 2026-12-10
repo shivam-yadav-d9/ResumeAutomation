@@ -1,0 +1,12 @@
+{
+ "Programming": {"Python": ["python3","py"], "Java": [], "JavaScript": ["js","ecmascript"], "TypeScript": ["ts"], "C++": ["cpp"], "C#": ["csharp"], "Go": ["golang"], "Rust": [], "PHP": [], "Ruby": [], "Kotlin": [], "Swift": [], "SQL": [], "R Programming": ["r language"], "Scala": [], "Bash": ["shell scripting"]},
+ "Web": {"React": ["reactjs","react.js"], "Angular": ["angularjs"], "Vue": ["vuejs","vue.js"], "Node.js": ["nodejs","node"], "Express": ["expressjs"], "Django": [], "Flask": [], "FastAPI": [], "Spring Boot": ["springboot"], "HTML": ["html5"], "CSS": ["css3"], "Tailwind CSS": ["tailwind"], "REST API": ["restful","rest apis"], "GraphQL": [], "Next.js": ["nextjs"]},
+ "Mobile": {"React Native": ["react-native"], "Expo": [], "Android": [], "iOS": [], "Flutter": [], "Dart": []},
+ "Data": {"Pandas": [], "NumPy": [], "Matplotlib": [], "Power BI": ["powerbi"], "Tableau": [], "Excel": ["ms excel","microsoft excel"], "Apache Spark": ["spark","pyspark"], "Hadoop": [], "Airflow": [], "ETL": [], "Data Analysis": ["data analytics"], "Data Visualization": []},
+ "AI/ML": {"Machine Learning": ["ml"], "Deep Learning": [], "NLP": ["natural language processing"], "Computer Vision": [], "TensorFlow": [], "PyTorch": [], "Scikit-learn": ["sklearn","scikit learn"], "Keras": [], "LLM": ["large language models"], "OpenAI": [], "Hugging Face": ["huggingface","transformers"], "spaCy": [], "OpenCV": []},
+ "Database": {"PostgreSQL": ["postgres"], "MySQL": [], "MongoDB": ["mongo"], "SQLite": [], "Redis": [], "Oracle": [], "SQL Server": ["mssql"], "Elasticsearch": [], "Firebase": [], "SQLAlchemy": []},
+ "Cloud/DevOps": {"AWS": ["amazon web services"], "Azure": [], "GCP": ["google cloud"], "Docker": [], "Kubernetes": ["k8s"], "Terraform": [], "Jenkins": [], "CI/CD": ["cicd","ci cd"], "Git": [], "GitHub": [], "Linux": [], "Nginx": [], "Celery": []},
+ "Testing": {"Pytest": [], "Selenium": [], "Jest": [], "JUnit": [], "Unit Testing": [], "Postman": []},
+ "Soft Skills": {"Communication": [], "Leadership": [], "Teamwork": ["team player","collaboration"], "Problem Solving": [], "Project Management": [], "Agile": ["scrum"], "Time Management": []},
+ "Business": {"Recruitment": ["talent acquisition","hiring"], "Sales": [], "Marketing": ["digital marketing"], "SEO": [], "Accounting": [], "Tally": [], "Customer Service": [], "Business Analysis": [], "Financial Analysis": [], "HR": ["human resources"]}
+}
